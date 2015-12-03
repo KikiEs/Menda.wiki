@@ -12,6 +12,9 @@
 <br>**III Schemat blokowy algorytmu**
 <br>![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xap1/v/t34.0-12/12309215_770460703076771_106393026_n.jpg?oh=a19017970f497a8bc3a4ca9321a75df0&oe=5663513D)
 <br><br>**IV Zdjęcia robota**
+<br><br>Widok robota z boku:
 ![Widok robota z boku](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xal1/v/t35.0-12/12343162_1072360952809094_1395140676_o.jpg?oh=4990d49ae7a1e0f6cd3747f28fbf29dc&oe=56634957)
+<br><br>Widok robota z dołu:
 ![Widok robota z dołu](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xat1/v/t35.0-12/12343140_1072360946142428_1791534352_o.jpg?oh=c4f2fbc47fff9040c07ef357b34b2ba7&oe=566329B6)
+<br><br>Widok robota z przodu:
 ![Widok robota z przodu](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xtl1/v/t35.0-12/12334198_1072360956142427_1595419975_o.jpg?oh=c5dd11ce29eddda83675fb8373fdf314&oe=56626F3F)
