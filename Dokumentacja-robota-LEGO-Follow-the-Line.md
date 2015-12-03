@@ -24,3 +24,6 @@ Zespół: Kamila Lis, Kinga Staszkiewicz, grupa 3AR
 ![Widok robota z przodu](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xtl1/v/t35.0-12/12334198_1072360956142427_1595419975_o.jpg?oh=c5dd11ce29eddda83675fb8373fdf314&oe=56626F3F)
 <br><br>Widok robota z tyłu:
 ![Widok z tyłu robota](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xpt1/v/t35.0-12/12318191_1072362792808910_889002855_o.jpg?oh=80368e65b42e5cd1cdc9eba2094a31a3&oe=56635312)
+
+### V Filmik z przykładowym przejazdem robota po trasie
+[jhh](https://www.youtube.com/watch?v=dDqo3A8hWzY&feature=youtu.be)
