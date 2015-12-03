@@ -1,4 +1,4 @@
-## *Menda
+## <i>Menda</i>
 
 Zespół: Kamila Lis, Kinga Staszkiewicz, grupa 3AR
 <br> <br> 
