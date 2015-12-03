@@ -1,5 +1,7 @@
-**Menda**
-<br>Zespół: Kinga Staszkiewicz, Kamila Lis
+**MENDA - robot LEGO Follow the Line**
+<br>Zespół: 
+<br>* Kamila Lis
+* Kinga Staszkiewicz
 <br><br>**I Konstrukcja**
 <p align="justify">Robot jest niewielki, zbudowany zwarcie, tak, by masę skoncentrować na dość niewielkiej przestrzeni i zapewnić mu zwinność. Dla zagwarantowania stabilności kostka EV3 (po włożeniu akumulatorów najcięższy element konstrukcji) umocowana jest bezpośrednio nad kołami w sposób umożliwiający szybkie odpięcie i wymianę baterii. Silniki umieszczone są z tyłu robota i napędzają koła niezależnie. Przód podpierany jest przez parę biernych kulek sferycznych (trolej) w celu możliwie dużego zmniejszenia tarcia. 
 <br>Do rozpoznawania linii służą przymocowane równolegle na przedzie robota czujniki światła i&nbsp;koloru. Ich położenie względem kół zapewnia kompromis pomiędzy szybką reakcją na ostre kąty a dokładnym śledzeniem linii. Czujniki zostały ustawione równolegle w takiej odległości od siebie, by każdy z nich mógł obserwować zewnętrzną krawędź linii i na tyle nisko, na ile pozwala na to konstrukcja (w celu jak najlepszego odczytu). Czujnik koloru znajduje się po lewej stronie, natomiast czujnik światła po prawej. Takie ustawienie zapewnia nam możliwość płynnego sterowania i łatwego warunku przejazdu przez skrzyżowanie. W celu późniejszej możliwości odnoszenia się do wartości odczytów koloru białego i czarnego, przed rozpoczęciem jazdy wczytywane są kolejno te wartości.
