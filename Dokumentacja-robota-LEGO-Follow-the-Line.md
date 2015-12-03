@@ -39,4 +39,6 @@ Zespół: Kamila Lis, Kinga Staszkiewicz, grupa 3AR
 * PROBLEM: różne zakresy odczytów czujnika światła i czujnika kolorów
   <br>ROZWIĄZANIE: funkcja normalizująca odczyty do wartości procentowych (0-100) w celu możliwości zastosowania jednych nastaw regulatora
 * PROBLEM: najechanie na przeszkodę pod kątem => zgubienie trasy/wjechanie w przeszkodę
-  <br>ROZWIĄZANIE: wspomniane w III naprostowywanie robota przed wykonaniem manewru omijania przeszkody
+  <br>ROZWIĄZANIE: wspomniane w **III** naprostowywanie robota przed wykonaniem manewru omijania przeszkody
+* PROBLEM: różne odczyty czujników w zależności od pory dnia i oświetlenia
+  <br>ROZWIĄZANIE: wczytywanie aktualnych wartości odczytów dla koloru czarnego i białego przed każdą jazdą
