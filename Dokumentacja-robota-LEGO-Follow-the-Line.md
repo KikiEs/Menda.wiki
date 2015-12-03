@@ -37,6 +37,6 @@ Zespół: Kamila Lis, Kinga Staszkiewicz, grupa 3AR
 ### VI Główne niedogodności
 <p align="justify">    
 * PROBLEM: różne zakresy odczytów czujnika światła i czujnika kolorów
-  ROZWIĄZANIE: funkcja normalizująca odczyty do wartości procentowych (0-100) w celu możliwości zastosowania jednych nastaw regulatora
+  <br>ROZWIĄZANIE: funkcja normalizująca odczyty do wartości procentowych (0-100) w celu możliwości zastosowania jednych nastaw regulatora
 * PROBLEM: najechanie na przeszkodę pod kątem => zgubienie trasy/wjechanie w przeszkodę
-  ROZWIĄZANIE: wspomniane w III naprostowywanie robota przed wykonaniem manewru omijania przeszkody
+  <br>ROZWIĄZANIE: wspomniane w III naprostowywanie robota przed wykonaniem manewru omijania przeszkody
