@@ -26,4 +26,4 @@ Zespół: Kamila Lis, Kinga Staszkiewicz, grupa 3AR
 ![Widok z tyłu robota](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xpt1/v/t35.0-12/12318191_1072362792808910_889002855_o.jpg?oh=80368e65b42e5cd1cdc9eba2094a31a3&oe=56635312)
 
 ### V Filmik z przykładowym przejazdem robota po trasie
-[![IMAGE ALT TEXT](https://www.youtube.com/upload_thumbnail?v=R_y5X6WZiBI&t=2)](https://youtu.be/R_y5X6WZiBI "Video Title")
+[![Pierwsze kroki Mendy](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xfp1/v/t35.0-12/12334013_1072409752804214_1571268485_o.jpg?oh=57daab07e57fe865bbce909545fa8ecf&oe=566301E2)](https://youtu.be/R_y5X6WZiBI "Pierwsze kroki Mendy")
