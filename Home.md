@@ -1,0 +1,1 @@
+Menda - dla znajomych Mendzia
