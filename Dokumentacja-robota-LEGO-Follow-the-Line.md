@@ -42,7 +42,8 @@ Zespół: Kamila Lis, Kinga Staszkiewicz, grupa 3AR
   <br>ROZWIĄZANIE: wspomniane w **III** naprostowywanie robota przed wykonaniem manewru omijania przeszkody
 * PROBLEM: różne odczyty czujników w zależności od pory dnia i oświetlenia
   <br>ROZWIĄZANIE: wczytywanie aktualnych wartości odczytów dla koloru czarnego i białego przed każdą jazdą
-
+* PROBLEM: trudności w znalezieniu nastaw regulatora PID umożliwiających przejechanie całej trasy (proste, zakręty, łuki)
+  <br> ROZWIĄZANIE: nastawy umożliwiające płynne śledzenie linii prostej i łuków oraz zastosowane dodatkowych warunków umożliwiających ostrzejsze skręty i powrót na linię w przypadku jej zgubienia
 ### VII Osiągnięte rezultaty
 <p align="justify"> Podczas zawodów robot uzyskał najszybsze czasy, jednak jego skuteczność była niestety tylko zadowalająca. Prawdopodobnie wynikało to z tego, iż początkowe odczyty kilka razy pobierała inna osoba niż zazwyczaj, a do sterowania potrzebne były wartości równe dla obu czujników (tj. podczas pobierania odczytu czarnego jednym z czujników tak właściwie pobierana była wartość "prawie" czarnego, co wpływało na korekcję i sterowanie robotem). W wyniku tego robot "wariował" i wyjeżdżał z trasy. Po powrocie do pobierania odczytów przez osobę pierwotnie za to odpowiedzialną robot zaczął zachowywać się prawidłowo, czyli tak jak podczas wielu przeprowadzonych wcześniej testów. 
 
