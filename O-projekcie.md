@@ -1,4 +1,4 @@
-<p align="center">**Menda**
+<p align="center", b>Menda </b>
 <br>Zespół: Kinga Staszkiewicz, Kamila Lis</p>
 <br><br>**I Konstrukcja**
 <p align="justify">Robot jest niewielki, zbudowany zwarcie, tak, by masę skoncentrować na dość niewielkiej przestrzeni i zapewnić mu zwinność. Dla zagwarantowania stabilności kostka EV3 (po włożeniu akumulatorów najcięższy element konstrukcji) umocowana jest bezpośrednio nad kołami w sposób umożliwiający szybkie odpięcie i wymianę baterii. Silniki umieszczone są z tyłu robota i napędzają koła niezależnie. Przód podpierany jest przez parę biernych kulek sferycznych (trolej) w celu możliwie dużego zmniejszenia tarcia. 
