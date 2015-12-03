@@ -16,7 +16,7 @@ Zespół: Kamila Lis, Kinga Staszkiewicz, grupa 3AR
 <br>    Dodatkowo zaimplementowana została funkcja zapewniająca powrót na linię po jej zgubieniu. Polega ona na zapamiętywaniu, którym czujnikiem, jako ostatnim robot przekroczył linię. W ten sposób po wyjechaniu na białą powierzchnię robot będzie skręcał w odpowiednią stronę, natomiast w przypadku odczytywania przez oba czujniki wartości czarnej czytana korekcja nie różni się i dzięki temu robot jest w stanie przejechać prosto przez skrzyżowanie.</p>
 <br>
 ###III Schemat blokowy algorytmu
-<br>![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xap1/v/t34.0-12/12309215_770460703076771_106393026_n.jpg?oh=a19017970f497a8bc3a4ca9321a75df0&oe=5663513D)
+<br>![](https://scontent-arn2-1.xx.fbcdn.net/hphotos-xpa1/v/l/t34.0-12/12346893_773366979452810_661396870_n.jpg?oh=a9d5aafe9df6890f27e3eba61cd86a90&oe=566239B2)
 <br><br>
 ###IV Zdjęcia robota
 <br>Widok robota z boku:
