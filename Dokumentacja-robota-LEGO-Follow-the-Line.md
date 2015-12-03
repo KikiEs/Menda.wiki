@@ -1,6 +1,7 @@
 #Menda
 
 Zespół: Kamila Lis, Kinga Staszkiewicz, grupa 3AR
+<br> Zajęcia: laboratorium z przedmiotu "Wstęp do robotyki", realizacja 15Z
 <br> <br> 
 ### I Konstrukcja
 <p align="justify">    Robot jest niewielki i zbudowany w sposób zwarty. Jego masa skoncentrowana jest w większości na niewielkiej przestrzeni, co zapewnia mu większą zwrotność i mu zwinność. 
